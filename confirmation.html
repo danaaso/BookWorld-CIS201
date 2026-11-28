@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book World | Order Confirmation</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Book<span>World</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="catalog.html">Catalog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="order.html">Order Book</a></li>
+                    <li><a href="confirmation.html" class="active">Order Summary</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="card">
+            <div id="confirmationBanner" class="alert-box alert-success" style="display: block;">
+                Order submitted successfully! Here is your organized order summary.
+            </div>
+
+            <h1>Order Details</h1>
+            <div id="orderDetailsContainer" class="summary-box">
+                <p>No order data found yet. Please go to the <a href="order.html">Order Book</a> page to submit an order.</p>
+            </div>
+
+            <a href="order.html" class="btn">Place Another Order</a>
+            <a href="index.html" class="btn btn-secondary">Back to Home</a>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Book World</strong> — Online Bookstore Project (CIS 201)</p>
+        <p>Riyadh, Saudi Arabia | support@bookworld-demo.com</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

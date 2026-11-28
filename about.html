@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book World | About Us</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Book<span>World</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="catalog.html">Catalog</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="order.html">Order Book</a></li>
+                    <li><a href="confirmation.html">Order Summary</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="card" id="missionCard">
+            <h1>About Book World</h1>
+            <p>Book World is a student-built online bookstore designed to make discovering and ordering books simple, fast, and transparent.</p>
+            <p>Our goal is to connect learners and readers with reliable technical and general books while demonstrating clean front-end web design principles.</p>
+
+            <div style="margin-top: 1rem; display: flex; gap: 0.8rem; flex-wrap: wrap;">
+                <button type="button" id="togglePolicyBtn" class="btn">Show / Hide Shipping Policy</button>
+                <button type="button" id="highlightThemeBtn" class="btn btn-secondary">Toggle Card Accent Style</button>
+            </div>
+
+            <div id="shippingPolicyBox" class="hidden-content">
+                <h3>Shipping &amp; Delivery Policy</h3>
+                <p>Orders are processed daily. Standard shipping adds a flat $5 fee per order, and orders of 3 or more books qualify for free shipping.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Core Values</h2>
+            <ul class="styled-list">
+                <li>Clear navigation and accessible layouts across pages</li>
+                <li>Accurate pricing and instant order confirmation</li>
+                <li>Student-focused learning resources</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Book World</strong> — Online Bookstore Project (CIS 201)</p>
+        <p>Riyadh, Saudi Arabia | support@bookworld-demo.com</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

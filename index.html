@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book World | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Book<span>World</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="catalog.html">Catalog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="order.html">Order Book</a></li>
+                    <li><a href="confirmation.html">Order Summary</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <h1>Welcome to Book World</h1>
+            <p>Discover curated books across software engineering, business, fiction, and personal growth—delivered right to your door.</p>
+            <a href="catalog.html" class="btn">Explore Catalog</a>
+            <a href="order.html" class="btn btn-secondary">Place an Order</a>
+        </section>
+
+        <section class="card">
+            <h2>Featured Books</h2>
+            <div class="book-grid">
+                <div class="book-item">
+                    <img id="featuredImg" src="images/book1.jpg" alt="Clean Code Book">
+                    <h3 id="featuredTitle">Clean Code Basics</h3>
+                    <p>Price: $25</p>
+                </div>
+                <div class="book-item">
+                    <img src="images/book2.jpg" alt="Web Design Guide">
+                    <h3>Modern Web Design</h3>
+                    <p>Price: $30</p>
+                </div>
+                <div class="book-item">
+                    <img src="images/book3.jpg" alt="Data Structures">
+                    <h3>Algorithms &amp; Logic</h3>
+                    <p>Price: $35</p>
+                </div>
+            </div>
+            <div style="margin-top: 1rem;">
+                <button type="button" id="swapFeaturedBtn" class="btn">Switch Featured Book</button>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Why Readers Choose Book World</h2>
+            <p>We focus on quality print editions, fast order processing, and clear pricing for students and everyday readers.</p>
+            <ol class="styled-list">
+                <li>Browse our categorized book table and select your preferred edition.</li>
+                <li>Fill out the quick order form with automatic cost calculation.</li>
+                <li>Review your confirmed order details instantly.</li>
+            </ol>
+        </section>
+
+        <section class="card">
+            <h3>Live Store Clock</h3>
+            <p id="currentDateTime">Loading current date and time...</p>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Book World</strong> — Online Bookstore Project (CIS 201)</p>
+        <p>Riyadh, Saudi Arabia | support@bookworld-demo.com</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

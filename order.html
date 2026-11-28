@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book World | Order Book</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">Book<span>World</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="catalog.html">Catalog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="order.html" class="active">Order Book</a></li>
+                    <li><a href="confirmation.html">Order Summary</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="card">
+            <h1>Book Order Form</h1>
+            <p>Complete the form below to calculate your total cost and submit your order.</p>
+
+            <div id="formAlert" class="alert-box alert-error"></div>
+
+            <form id="bookOrderForm" novalidate>
+                <div class="form-group">
+                    <label for="customerName">Full Name *</label>
+                    <input type="text" id="customerName" name="customerName" placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="customerEmail">Email Address *</label>
+                    <input type="email" id="customerEmail" name="customerEmail" placeholder="example@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="customerPhone">Phone Number *</label>
+                    <input type="tel" id="customerPhone" name="customerPhone" placeholder="05XXXXXXXX">
+                </div>
+
+                <div class="form-group">
+                    <label for="bookSelect">Select Book *</label>
+                    <select id="bookSelect" name="bookSelect">
+                        <option value="" data-price="0">-- Choose a book --</option>
+                        <option value="Clean Code Basics ($25)" data-price="25">Clean Code Basics - $25</option>
+                        <option value="Modern Web Design ($30)" data-price="30">Modern Web Design - $30</option>
+                        <option value="Algorithms & Logic ($35)" data-price="35">Algorithms &amp; Logic - $35</option>
+                        <option value="Information Systems Guide ($28)" data-price="28">Information Systems Guide - $28</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="quantityInput">Quantity *</label>
+                    <input type="number" id="quantityInput" name="quantityInput" min="1" max="20" value="1">
+                </div>
+
+                <div class="form-group">
+                    <label for="notesInput">Delivery Notes (Optional)</label>
+                    <textarea id="notesInput" name="notesInput" rows="3" placeholder="Any delivery instructions..."></textarea>
+                </div>
+
+                <div class="summary-box">
+                    <p><strong>Subtotal:</strong> <span id="subtotalDisplay">$0</span></p>
+                    <p><strong>Shipping Fee:</strong> <span id="shippingDisplay">$0</span></p>
+                    <p><strong>Estimated Total:</strong> <span id="totalDisplay">$0</span></p>
+                </div>
+
+                <button type="submit" id="submitOrderBtn" class="btn">Submit Order</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Book World</strong> — Online Bookstore Project (CIS 201)</p>
+        <p>Riyadh, Saudi Arabia | support@bookworld-demo.com</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
